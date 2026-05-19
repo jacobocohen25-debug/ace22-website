@@ -12,7 +12,7 @@
 <meta property="og:description" content="Diseño, abastecimiento, manufactura, branding, e-commerce, retail y marca — todos los servicios que su marca de calzado necesita, bajo un solo proceso coordinado.">
 <meta property="og:type" content="website">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://www.ace22generaltrading.com/">
+<link rel="canonical" href="https://www.ace22general.com/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,8 +26,8 @@
   "@type": "Organization",
   "name": "ACE 22 General Trading Corp",
   "description": "Empresa global de desarrollo y abastecimiento de calzado con base en Panamá, especializada en diseño de producto, abastecimiento de fábrica, desarrollo de materiales, branding y marca privada, consultoría de e-commerce, abastecimiento minorista y mayorista, coordinación de cadena de suministro, y registro internacional de marca.",
-  "url": "https://www.ace22generaltrading.com",
-  "email": "info@ace22generaltrading.com",
+  "url": "https://www.ace22general.com",
+  "email": "info@ace22general.com",
   "areaServed": "Worldwide",
   "address": { "@type": "PostalAddress", "addressCountry": "PA" },
   "serviceType": [
@@ -1061,6 +1061,52 @@ section { padding: 110px 0; }
 }
 
 /* ============================================================
+   19d. FADE BACKGROUND IMAGES & CATEGORIES BANNER
+============================================================ */
+
+/* Hero faded background image */
+.hero { position: relative; overflow: hidden; }
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: url('images/hero-bg.png');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.10;
+  pointer-events: none;
+}
+.hero > .container { position: relative; z-index: 1; }
+
+/* Authority Signals faded background image */
+.authority { position: relative; overflow: hidden; }
+.authority__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: url('images/factory.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.06;
+  pointer-events: none;
+}
+.authority > .container { position: relative; z-index: 1; }
+
+/* Categories banner header image */
+.categories__banner {
+  margin-bottom: 56px;
+  border-radius: 6px;
+  overflow: hidden;
+  aspect-ratio: 21 / 9;
+  max-height: 360px;
+  box-shadow: 0 20px 40px rgba(15, 27, 45, 0.08);
+}
+.categories__banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (max-width: 760px) {
+  .categories__banner { aspect-ratio: 16 / 10; margin-bottom: 40px; }
+}
+
+/* ============================================================
    20. ANIMATIONS
 ============================================================ */
 .reveal {
@@ -1128,6 +1174,7 @@ section { padding: 110px 0; }
 
 <!-- ============================ HERO ============================ -->
 <section class="hero" id="hero">
+  <div class="hero__bg" aria-hidden="true"></div>
   <div class="container">
     <div class="hero__grid">
       <div>
@@ -1295,9 +1342,8 @@ section { padding: 110px 0; }
     </div>
 
     <div class="section-image">
-      <img src="images/footwear-1.jpg"
-           onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1200&q=80';"
-           alt="Premium footwear product developed by ACE 22 General Trading Corp"
+      <img src="images/runners.jpg"
+           alt="Close-up of trail running footwear in use"
            width="1200" height="500" loading="lazy">
     </div>
   </div>
@@ -1305,6 +1351,7 @@ section { padding: 110px 0; }
 
 <!-- ============================ AUTHORITY SIGNALS ============================ -->
 <section class="authority reveal">
+  <div class="authority__bg" aria-hidden="true"></div>
   <div class="container">
     <div class="section-head">
       <span class="label label--copper" data-es="Por qué elegir un socio estructurado" data-en="Why choose a structured partner">Por qué elegir un socio estructurado</span>
@@ -1451,12 +1498,23 @@ section { padding: 110px 0; }
 
     </div>
 
+    <div class="section-image">
+      <img src="images/materials.jpg"
+           alt="Footwear insoles and material samples on a wooden surface — technical material development"
+           width="1200" height="500" loading="lazy">
+    </div>
+
   </div>
 </section>
 
 <!-- ============================ CATEGORIES ============================ -->
 <section class="categories reveal">
   <div class="container">
+    <div class="categories__banner">
+      <img src="images/categories.jpg"
+           alt="Assorted footwear collection across multiple categories displayed on a shelf"
+           width="1200" height="500" loading="lazy">
+    </div>
     <div class="section-head">
       <span class="label label--copper" data-es="Lo que desarrollamos" data-en="What we develop">Lo que desarrollamos</span>
       <h2 data-es="Categorías de calzado en las que trabajamos" data-en="Footwear categories we work across">Categorías de calzado en las que trabajamos</h2>
@@ -1631,6 +1689,12 @@ section { padding: 110px 0; }
         Colocación en canales, listados en marketplace, compradores mayoristas y estrategia de ventas — conectando su producto con los mercados correctos.</p>
       </div>
     </div>
+
+    <div class="section-image">
+      <img src="images/process.jpg"
+           alt="Footwear development professional inspecting product fit and quality during the sampling process"
+           width="1200" height="500" loading="lazy">
+    </div>
   </div>
 </section>
 
@@ -1708,9 +1772,8 @@ section { padding: 110px 0; }
     </div>
 
     <div class="section-image">
-      <img src="images/footwear-2.png"
-           onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=1200&q=80';"
-           alt="Footwear collection range developed by ACE 22 General Trading Corp"
+      <img src="images/sustainable.jpg"
+           alt="Sustainable footwear display made from upcycled materials representing brand range"
            width="1200" height="500" loading="lazy">
     </div>
   </div>
@@ -1979,7 +2042,7 @@ section { padding: 110px 0; }
 
         <div class="contact__email-line">
           <span data-es="¿Prefiere correo electrónico directo?" data-en="Prefer direct email?">¿Prefiere correo electrónico directo?</span><br>
-          <a href="mailto:info@ace22generaltrading.com">info@ace22generaltrading.com</a>
+          <a href="mailto:info@ace22general.com">info@ace22general.com</a>
         </div>
       </div>
 
@@ -1995,7 +2058,7 @@ section { padding: 110px 0; }
           1. Formspree (https://formspree.io) — replace REPLACE_WITH_REAL_ID with your form ID
           2. Your own backend POST endpoint
           3. Netlify Forms — add netlify attribute to the form tag
-          All submissions must route to: info@ace22generaltrading.com
+          All submissions must route to: info@ace22general.com
         -->
         <form id="contactForm"
               action="https://formspree.io/f/REPLACE_WITH_REAL_ID"
@@ -2122,8 +2185,8 @@ section { padding: 110px 0; }
           </p>
 
           <div class="form-error-msg" id="formError" role="alert"
-               data-es="Hubo un problema al enviar el formulario. Por favor envíenos un correo directamente a info@ace22generaltrading.com."
-               data-en="There was a problem submitting the form. Please email us directly at info@ace22generaltrading.com.">
+               data-es="Hubo un problema al enviar el formulario. Por favor envíenos un correo directamente a info@ace22general.com."
+               data-en="There was a problem submitting the form. Please email us directly at info@ace22general.com.">
           </div>
         </form>
       </div>
@@ -2178,7 +2241,7 @@ section { padding: 110px 0; }
           <li><strong class="first" data-es="Para consultas de proyecto:" data-en="For project inquiries:">Para consultas de proyecto:</strong>
             <a href="#contact" data-es="Formulario de consulta" data-en="Inquiry form">Formulario de consulta</a></li>
           <li><strong data-es="Correo electrónico:" data-en="Email:">Correo electrónico:</strong>
-            <a href="mailto:info@ace22generaltrading.com">info@ace22generaltrading.com</a></li>
+            <a href="mailto:info@ace22general.com">info@ace22general.com</a></li>
           <li style="margin-top:14px;" data-es="Respondemos a todas las consultas dentro de 2 días hábiles."
               data-en="We respond to all inquiries within 2 business days.">
               Respondemos a todas las consultas dentro de 2 días hábiles.
